@@ -6,6 +6,28 @@ This repository contains my submission for the AVO Assessment. The project inclu
 The aim of this project is to demonstrate understanding of database design concepts, system structure, and practical implementation of a software solution.
 
 
+------
+
+## How to Run the Project
+
+### Step 1: Download / Clone the Repository
+- Download the repository as a ZIP file from GitHub
+- Extract (unzip) the folder to your computer
+
+---
+
+### Step 2: Open the Solution
+- Open the extracted folder
+- Navigate to the `Aidan-Lottering---AvoTest-main` folder
+- Locate the **Visual Studio Solution file (Assessment.sln)**
+
+---
+
+### Step 3: Run in Visual Studio
+- Double-click the `Assessment.sln` file to open the project in Visual Studio
+- Once opened, allow Visual Studio to load all dependencies
+- Click the **Start (▶ Run)** button or press `F5` to run the application
+
 ---
 
 ## Contents
