@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Aidan\\Downloads\\Aidan Lottering_AvoTest_Practical\\Assessment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31442CEA-50C3-0322-EB16-E349967E23BA}|Assessment.csproj|c:\\users\\aidan\\downloads\\aidan lottering_avotest_practical\\assessment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31442CEA-50C3-0322-EB16-E349967E23BA}|Assessment.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31442CEA-50C3-0322-EB16-E349967E23BA}|Assessment.csproj|c:\\users\\aidan\\downloads\\aidan lottering_avotest_practical\\assessment\\sectiona\\ds1_palindrome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31442CEA-50C3-0322-EB16-E349967E23BA}|Assessment.csproj|solutionrelative:sectiona\\ds1_palindrome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DS1_Palindrome.cs",
+              "DocumentMoniker": "C:\\Users\\Aidan\\Downloads\\Aidan Lottering_AvoTest_Practical\\Assessment\\SectionA\\DS1_Palindrome.cs",
+              "RelativeDocumentMoniker": "SectionA\\DS1_Palindrome.cs",
+              "ToolTip": "C:\\Users\\Aidan\\Downloads\\Aidan Lottering_AvoTest_Practical\\Assessment\\SectionA\\DS1_Palindrome.cs",
+              "RelativeToolTip": "SectionA\\DS1_Palindrome.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T10:35:54.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Aidan\\Downloads\\Aidan Lottering_AvoTest_Practical\\Assessment\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Aidan\\Downloads\\Aidan Lottering_AvoTest_Practical\\Assessment\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T10:31:06.531Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
